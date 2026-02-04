@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JELWO Jewelry</title>
+  <link rel="stylesheet" href="style.css">
+  
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="top-bar">
+ 
+  <div class="logo-announcement">
+    <div class="header__logo">
+      <a href="index.html"><img src="image/logo.webp" alt="Logo"></a>
+    </div>
+    <div class="header__divider"></div>
+    <div class="announcement">Free UK standard delivery on all orders.</div>
+  </div>
+
+  
+  
+<div class="search-login-icons">
+  <!-- Search -->
+  <div class="search-container">
+    <input type="text" placeholder="Search product..." class="search-box">
+    <i class="fas fa-search search-icon"></i>
+  </div>
+
+  <!-- User -->
+  <a href="sign-in.html">
+    <i class="fa-solid fa-user"></i>
+  </a>
+
+  <!-- Wishlist -->
+  <a href="wishlist.html">
+    <i class="fa-solid fa-heart"></i><span>(0)</span>
+  </a>
+
+  <!-- Cart -->
+   <input type="checkbox" id="cart-toggle">
+
+  <!-- Cart Icon -->
+  <label for="cart-toggle" class="cart-btn">
+    <i class="fa-solid fa-bag-shopping"></i><span>(0)</span>
+  </label>
+
+  <!-- Overlay -->
+  <label for="cart-toggle" class="cart-overlay"></label>
+
+  <!-- Sidebar Cart -->
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <span>My shopping cart</span>
+      <label for="cart-toggle" class="close-btn">✖</label>
+    </div>
+
+    <div class="cart-empty">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <p>Your cart is empty</p>
+      <button class="continue-btn">CONTINUE SHOPPING</button>
+    </div>
+
+    <div class="suggestions">
+      <h3>You might also like</h3>
+      <div class="suggestion-item">
+        <img src="https://via.placeholder.com/70" alt="Pendant">
+        <div>
+          <p>Framed gold pendant</p>
+          <p>Rs. 22.00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+<nav class="nav-bar">
+  <div class="contact">
+    <i class="fas fa-headset"></i> <span>(220) 123 456 7890</span>
+  </div>
+
+  <ul class="nav-menu">
+ 
+  <!-- HOME -->
+<li class="dropdown-parent">
+  <a href="index.html">HOME</a> <i class="fas fa-chevron-down"></i>
+  <div class="mega-menu home-menu">
+    <div class="home-item">
+      <img src="image/home/home1.webp" alt="Unique Jewelry">
+      <span>01 Unique Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home2.webp" alt="Modern Jewelry">
+      <span>02 Modern Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home3.webp" alt="Traditional Jewelry">
+      <span>03 Traditional Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home4.webp" alt="Luxury Jewelry">
+      <span>04 Luxury Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home5.webp" alt="Elegant Jewelry">
+      <span>05 Elegant Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home6.webp" alt="Classic Jewelry">
+      <span>06 Classic Jewelry</span>
+    </div>
+  </div>
+</li>
+
+
+  <!-- SHOP -->
+<li class="dropdown-parent">
+  <a href="collection.html">SHOP</a> <i class="fas fa-chevron-down"></i>
+  <div class="mega-menu-shop">
+    
+    <div class="menu-column1">
+     <h4><a href="earrings.html">Earrings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="gold-earrings.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Bucket shoes</a>
+      <a href="rashmi-ring.html">Diamond rashmi ring</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="diamond-ring.html">Glitter diamond ring</a>
+    </div>
+
+    <div class="menu-column1">
+      <h4><a href="necklace.html"> Necklace</a></h4>
+      <a href="gold-earrings.html">Rose gold rings</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="rashmi-ring.html">Bucket shoes</a>
+      <a href="flowerjumka.html">Color print sandal</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="pearl-earrings.html">Simple Pearl earrings</a>
+    </div>
+
+    <div class="menu-column1">
+      <h4><a href="rings.html">Rings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Dark sunglasses</a>
+      <a href="diamond-ring.html">Half sleeve tshirt</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="nosepin.html">Gold nose pin</a>
+    </div>
+
+    <div class="menu-column1">
+      <h4><a href="bracelets.html">Bracelets</a></h4>
+      <a href="diamond-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Formal shoes</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="rashmi-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+    </div>
+
+    <!-- Banner Image -->
+    <div class="menu-banner1">
+      <a href="shop-banner.html">
+        <img src="image/home/shop-banner.webp" alt="Shop Banner">
+      </a>
+    </div>
+
+  </div>
+</li>
+
+<!-- PRODUCTS -->
+
+<!-- PRODUCTS -->
+<li class="dropdown-parent">
+  <a href="gold-earrings.html">PRODUCTS</a> <i class="fas fa-chevron-down"></i>
+  <div class="mega-menu-products7">
+    
+    <!-- Column 1 -->
+    <div class="menu-column7">
+      <h4><a href="earrings.html">Earrings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="gold-earrings.html">Brown sunglasses</a>
+      <a href="flowerjumka.htmls">Bucket shoes</a>
+      <a href="rashmi-ring.html">Diamond rashmi ring</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="diamond-ring.html">Glitter diamond ring</a>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="menu-column7">
+      <h4><a href="bracelets.html">Bracelets</a></h4>
+      <a href="diamond-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Formal shoes</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="rashmi-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="menu-column7">
+      <h4><a href="necklace.html">Necklace</a></h4>
+      <a href="gold-earrings.html">Rose gold rings</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="rashmi-ring.html">Bucket shoes</a>
+      <a href="flowerjumka.html">Color print sandal</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="pearl-earrings.html">Simple Pearl earrings</a>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="menu-column7">
+      <h4><a href="rings.html"> Rings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Dark sunglasses</a>
+      <a href="diamond-ring.html">Half sleeve tshirt</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="nosepin.html">Gold nose pin</a>
+    </div>
+
+   <div class="menu-banner1">
+      <a href="shop-banner.html">
+        <img src="image/home/shop-banner.webp" alt="Shop Banner">
+      </a>
+    </div>
+   
+
+  </div>
+</li>
+
+
+  <!-- BLOG -->
+  <li><a href="blog.html">BLOG</a></li>
+
+  <!-- PAGES -->
+  <li class="dropdown-parent">
+  <a href="aboutus.html">PAGES</a> <i class="fas fa-chevron-down"></i>
+  <ul class="dropdown pages-dropdown">
+    
+    <!-- About Us with Submenu -->
+    <li class="has-submenu">
+      <a href="aboutus.html">About us <i class="fas fa-chevron-right"></i></a>
+      <ul class="sub-dropdown">
+        <li><a href="aboutus.html">About us 1</a></li>
+        <li><a href="about-us2.html">About us 2</a></li>
+      </ul>
+    </li>
+
+    <!-- Contact with Submenu -->
+    <li class="has-submenu">
+      <a href="contact1.html">Contact <i class="fas fa-chevron-right"></i></a>
+      <ul class="sub-dropdown">
+        <li><a href="contact1.html">Contact 1</a></li>
+        <li><a href="contact2.html">Contact 2</a></li>
+      </ul>
+    </li>
+
+    <li><a href="Faq's.html">FAQ's</a></li>
+    <li><a href="privacy-policy.html">Privacy policy</a></li>
+    <li><a href="refund-policy.html">Refund policy</a></li>
+    <li><a href="store-location.html">Store location</a></li>
+    <li><a href="shippinh&return.html">Shipping & return</a></li>
+    <li><a href="terms&condition.html">Terms & condition</a></li>
+  </ul>
+</li>
+
+</ul>
+
+  <div class="try-home"> 
+    <i class="fas fa-home"></i> <span>FREE TRY AT HOME</span>
+  </div>
+</nav>
+
+
+
+<div class="divider-p"></div>
+
+<div class="product-1-breadcrumb">
+    <a href="index.html">Home</a> / <span>Glitter diamond ring</span>
+  </div>
+
+  <!-- Product Section -->
+  <section class="product-1-container">
+    
+    <!-- Left Image -->
+    <div class="product-1-left">
+  <div class="product-1-left-main-slide">
+    <img src="image/rings/ring22.webp" class="active" alt="Earring 1">
+    <img src="image/rings/ring22-1.webp" alt="Earring 2">
+    <img src="image/rings/ring22-2.webp" alt="Earring 3">
+    <img src="image/rings/ring22-3.webp" alt="Earring 4">
+    <img src="image/rings/ring22-4.webp" alt="Earring 5">
+     <button class="product-1-left-prev">&#8592;</button>
+<button class="product-1-left-next">&#8594;</button>
+  </div>
+  <div class="product-1-left-thumbnails">
+    <img src="image/rings/ring2.webp" class="active" alt="Thumb 1">
+    <img src="image/rings/ring2-1.webp" alt="Thumb 2">
+    <img src="image/rings/ring2-2.webp" alt="Thumb 3">
+    <img src="image/rings/ring2-3.webp" alt="Thumb 4">
+    <img src="image/rings/ring2-4.webp" alt="Thumb 5">
+  </div>
+</div>
+  
+
+    <!-- Right Details -->
+    <div class="product-1-right">
+      <h2>Glitter diamond ring</h2>
+
+      <!-- Rating (clickable) -->
+
+<div class="product-1-rating">
+  <span class="product-1-star" data-value="1">&#9733;</span>
+  <span class="product-1-star" data-value="2">&#9733;</span>
+  <span class="product-1-star" data-value="3">&#9733;</span>
+  <span class="product-1-star" data-value="4">&#9733;</span>
+  <span class="product-1-star" data-value="5">&#9733;</span>
+  <span class="product-1-review-text">No reviews</span>
+</div>
+
+
+      <div class="product-1-price">
+        <span class="product-1-new-price">Rs. 22.00</span>
+        <span class="product-1-old-price">Rs. 40.00</span>
+        <span class="product-1-discount">Sale 45%</span>
+      </div>
+       <p class="product-1-tax">Tax included. Shipping calculated at checkout.</p>
+      <p class="product-1-stock">● 15 in stock</p>
+
+      <p class="product-1-desc">
+        Care for fiber: 30% more recycled polyester. We label garments manufactured 
+        using environmentally friendly technologies and raw materials with the Join Life label.
+      </p>
+
+      <div class="product-1-sale-timer">
+  <span class="product-1-sale-text">Hurry up! Sale ends in:</span>
+  <div class="countdown-1" data-endtime="2025-12-21T23:59:59">
+    <span class="days">00</span> :
+    <span class="hours">00</span> :
+    <span class="minutes">00</span> :
+    <span class="seconds">00</span>
+  </div>
+</div>
+
+
+
+
+    <div class="product-1-color-options">
+  <span>Color: <strong id="selected-color" class="selected-color">GOLD</strong></span>
+  <div class="color-buttons">
+    <button type="button" class="active" data-color="GOLD">GOLD</button>
+<button type="button" data-color="BEIGE">BEIGE</button>
+<button type="button" data-color="SILVER">SILVER</button>
+  </div>
+</div>
+      <div class="product-1-quantity">
+        <button>-</button>
+        <input type="text" value="1">
+        <button>+</button>
+      </div>
+
+      <div class="product-1-buttons">
+        <button class="product-1-cart">ADD TO CART</button>
+        <button class="product-1-buy">BUY IT NOW</button>
+      </div>
+
+
+
+ <div class="product-12-top-menu">
+    <div class="product-12-menu-item product-12-wishlist" id="product-12-wishlistBtn">
+      <i class="fa-regular fa-heart"></i> WISHLIST
+    </div>
+    <a href="sizeguide.html" class="product-12-menu-item">
+      <i class="fa-regular fa-file-lines"></i> SIZEGUIDE
+    </a>
+    <div class="product-12-menu-item" id="openQuestion">
+      <i class="fa-regular fa-pen-to-square"></i> QUESTION
+    </div>
+    <a href="share.html" class="product-12-menu-item">
+      <i class="fa-solid fa-share-nodes"></i> SHARE
+    </a>
+  </div>
+  
+  <!-- ========== MODAL BOX ========== -->
+  <div id="questionModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h2>Ask a question</h2>
+      <input type="text" placeholder="Your name*" required>
+      <input type="text" placeholder="Your phone number">
+      <input type="email" placeholder="Your email*" required>
+      <textarea placeholder="Your message*" rows="4"></textarea>
+      <p class="required-text">* Required fields</p>
+      <button type="submit">SUBMIT NOW</button>
+    </div>
+  </div>
+
+
+
+
+
+      <!-- Product Info Section -->
+<div class="product-1-info-section">
+
+  <!-- Delivery / Returns / SKU -->
+  <div class="product-1-details">
+    <p><strong>Delivery:</strong> Estimated delivery time: 5-7 days</p>
+    <p><strong>Returns:</strong> Within 45 days of purchase</p>
+    <p><strong>Sku:</strong> 445</p>
+  </div>
+
+  <!-- Payment & Security -->
+  <div class="product-1-payment-card">
+  <h3>Payment & Security</h3>
+  
+  <div class="product-1-payment-icons">
+    <a href="https://visa.com" target="_blank">
+      <img src="https://cdn.simpleicons.org/visa" width="38" height="24" alt="Visa">
+    </a>
+    <a href="https://mastercard.com" target="_blank">
+     <img src="https://cdn.simpleicons.org/mastercard" width="38" height="24" alt="Mastercard">
+    </a>
+    <a href="https://americanexpress.com" target="_blank">
+      <img src="https://cdn.simpleicons.org/americanexpress" width="38" height="24" alt="American Express">
+    </a>
+    <a href="https://paypal.com" target="_blank">
+    <img src="https://cdn.simpleicons.org/paypal" width="38" height="24" alt="PayPal">
+    </a>
+    <a href="https://discover.com" target="_blank">
+     <img src="https://cdn.simpleicons.org/discover" width="38" height="24" alt="Discover">
+    </a>
+  </div>
+
+  <p>
+    Your payment information is processed securely. We do not store credit card details 
+    nor have access to your credit card information.
+  </p>
+</div>
+
+  <!-- Extra Info (Icons Row) -->
+ <!-- Extra Info (Font Awesome icons with links) -->
+<div class="product-1-extra-info">
+  <div class="product-1-info-box">
+    <a href="https://www.google.com/maps" target="_blank">
+      <i class="fa fa-map-marker-alt product-1-icon" aria-hidden="true"></i>
+      <p><strong>Order tracking</strong></p>
+    </a>
+  </div>
+  <div class="product-1-info-box">
+    <a href="gold-earrings.html" target="_blank">
+      <i class="fa fa-redo product-1-icon" aria-hidden="true"></i>
+      <p><strong>90 days return</strong></p>
+    </a>
+  </div>
+  <div class="product-1-info-box">
+    <a href="gold-earrings.html" target="_blank">
+      <i class="fa fa-dollar-sign product-1-icon" aria-hidden="true"></i>
+      <p><strong>Money guarantee</strong></p>
+    </a>
+  </div>
+</div>
+
+</div>
+    </div>
+
+    
+
+  </section>
+ <section class="product-1-details">
+
+    <div class="accordion">
+
+      <!-- Description -->
+      <details open>
+        <summary>Description</summary>
+        <div class="desc-grid">
+          <div class="desc-image">
+            <img src="image/rings/product-description.avif" alt="Product">
+          </div>
+          <div class="desc-col">
+            <h4>Product Specifications</h4>
+            <p>Care for fiber: 30% more recycled polyester. We label garments manufactured using environmentally friendly technologies and raw materials with the Join Life label.</p>
+
+            <h4>Washing Instructions</h4>
+            <p>Iron maximum 100°C.<br>Do not bleach.<br>Do not dry clean.</p>
+          </div>
+          <div class="desc-col">
+            <h4>Material</h4>
+            <p>The Green to Wear 2.0 standard aims to minimize the environmental impact of textile production. To this end, we have developed Inditex's The List program.</p>
+
+            <h4>Wearing</h4>
+            <p>Model is 1.84 m wearing<br>Size M</p>
+          </div>
+        </div>
+      </details>
+
+      <!-- Additional Info -->
+      <details>
+        <summary>Additional info</summary>
+        
+         <div class="product-1-additional-info">
+        <table class="product-1-info-table">
+          <tr>
+            <th>Vendor</th>
+            <td>Jelwo</td>
+          </tr>
+          <tr>
+            <th>Type</th>
+            <td>Jewelry</td>
+          </tr>
+          <tr>
+            <th>Color</th>
+            <td>Brown , Gold , Orange</td>
+          </tr>
+          <tr>
+            <th>SKU</th>
+            <td>445</td>
+          </tr>
+          <tr>
+            <th>Barcode</th>
+            <td>12</td>
+          </tr>
+          <tr>
+            <th>Weight</th>
+            <td>0.172 kg</td>
+          </tr>
+        </table>
+      </div>
+      </details>
+
+      <!-- Return Policies -->
+      <details>
+        <summary>Return policies</summary>
+        <div class="product-1-return-policy">
+    <p>
+      Provided the conditions in our refund policy have been met, refunds will be processed using the original form of payment. 
+      You can return an item purchased online by posting it to us. Please contact customer service for return address. 
+      Please note that delivery costs will be excluded from the refund unless goods are returned in accordance with your statutory rights 
+      (e.g. they are faulty or not as ordered).
+    </p>
+
+    <ul>
+      <li>The items with the original receipt are returned within 30 days of purchase.</li>
+      <li>Items must be in the original condition as purchased with all labels/tickets attached.</li>
+    </ul>
+
+    <p>
+      Provided the conditions in our refund policy have been met, refunds will be processed using the original form of payment. 
+      You can return an item purchased online by posting it to us. Please contact customer service for return address. 
+      Please note that delivery costs will be excluded from the refund unless goods are returned in accordance with your statutory rights 
+      (e.g. they are faulty or not as ordered).
+    </p>
+  </div>
+      </details>
+
+      <!-- Review -->
+      <details>
+  <summary>Review</summary>
+  <div class="product-123-review-section">
+    <div class="product-123-review-title">Customer Reviews</div>
+
+    <div class="product-123-review-box">
+      <!-- Left side (stars + text) -->
+      <div class="product-123-left-side">
+        <div class="product-123-stars">☆☆☆☆☆</div>
+        <div class="product-123-review-text">Be the first to write a review</div>
+      </div>
+
+      <!-- Right side (button) -->
+      <div class="product-123-right-side">
+        <button id="toggleReviewBtn" class="product-123-btn-review">WRITE A REVIEW</button>
+      </div>
+    </div>
+
+    <!-- Hidden Review Form -->
+    <div id="reviewForm" class="product-123-hidden-form">
+      <h2>Write a review</h2>
+
+      <!-- Stars -->
+      <div class="product-1234-stars">
+        <input type="radio" id="star5" name="rating" value="5">
+        <label for="star5">&#9733;</label>
+
+        <input type="radio" id="star4" name="rating" value="4">
+        <label for="star4">&#9733;</label>
+
+        <input type="radio" id="star3" name="rating" value="3">
+        <label for="star3">&#9733;</label>
+
+        <input type="radio" id="star2" name="rating" value="2">
+        <label for="star2">&#9733;</label>
+
+        <input type="radio" id="star1" name="rating" value="1">
+        <label for="star1">&#9733;</label>
+      </div>
+
+      <!-- Title & Review -->
+      <input type="text" maxlength="100" class="product-1234-review-input" placeholder="Give your review a title">
+      <textarea class="product-1234-review-input product-1234-textarea" placeholder="Write your comments here"></textarea>
+
+      <!-- Upload -->
+      <!-- Upload -->
+<div class="product-1234-upload-box" onclick="document.getElementById('fileUpload').click();">
+  <i>&#8682;</i>
+  <p>Picture/Video (optional)</p>
+</div>
+
+<!-- Hidden File Input -->
+<input type="file" id="fileUpload" class="product-1234-hidden-file" accept="image/*,video/*">
+
+      <!-- Name & Email -->
+      <input type="text" class="product-1234-review-input" placeholder="Enter your name (public)">
+      <input type="email" class="product-1234-review-input" placeholder="Enter your email (private)">
+
+      <!-- Data Notice -->
+      <p class="product-1234-data-notice">
+        How we use your data: We’ll only contact you about the review you left, and only if necessary. 
+        By submitting your review, you agree to our 
+        <a href="#">terms</a>, <a href="#">privacy</a> and <a href="#">content</a> policies.
+      </p>
+
+      <!-- Buttons -->
+      <div class="product-1234-buttons">
+        <button id="cancelReviewBtn" type="button" class="product-1234-button product-1234-cancel">Cancel Review</button>
+        <button class="product-1234-button product-1234-submit">Submit Review</button>
+      </div>
+    </div>
+  </div>
+</details>
+    </div>
+
+  </section>
+
+
+ <div class="product-12-main">
+
+    <!-- First Block (Image Left + Text Right) -->
+    <div class="product-12-section">
+      <div class="product-12-image-box">
+      <a href="https://yourlink.com">
+        <img src="image/home/product-about-img-1.webp" alt="Fashion Image">
+      </a></div>
+      <div class="product-12-text-box">
+        <h2>New woman fashion arrivals</h2>
+        <p>As part of our mission create space for women to express their sensuality without shame fear or the patriarchal gaze we’re asking women to invite us into their most intimate space.</p>
+        <a href="https://yourlink.com" class="product-12-btn">SHOP NOW</a>
+      </div>
+    </div>
+
+    <!-- Second Block (Image Right + Text Left) -->
+    <div class="product-12-section product-12-reverse">
+      <div class="product-12-image-box">
+      <a href="https://yourlink.com">
+        <img src="image/home/product-about-img-2.webp" alt="Fashion Image">
+      </a></div>
+      <div class="product-12-text-box">
+        <h2>Exclusive jewelry arrivals</h2>
+        <p>Discover our new collection of jewelry designed to bring elegance and confidence. Each piece reflects timeless beauty crafted with passion and precision.</p>
+        <a href="https://yourlink.com" class="product-12-btn">SHOP NOW</a>
+      </div>
+    </div>
+
+  </div>
+
+<section class="pro-07-new-jewelry">
+  <h2>Recomanded Products</h2>
+  <div class="pro-07-products">
+
+    <!-- Product 1 -->
+    <div class="pro-07-product">
+      <div class="pro-07-discount">25%</div>
+      <div class="pro-07-product-img">
+        <img src="image/earrings/earring1.webp" alt="Pearl Earrings" class="pro-07-main-img">
+        <img src="image/earrings/earring1-1.webp" alt="Pearl Earrings Back" class="pro-07-hover-img">
+        <div class="pro-07-overlay">
+          <i class="fas fa-heart"></i>
+          <i class="fas fa-eye"></i>
+        </div>
+      </div>
+      <div class="pro-07-divider"></div>
+      
+      <div class="pro-07-info">
+        <p class="pro-07-category">JEWELRY</p>
+        <h3>Simple Pearl Earrings</h3>
+        <p class="pro-07-price">Rs. 15.00 <s>Rs. 20.00</s></p>
+        <div class="pro-07-hover-actions">
+          <div class="pro-07-action-row">
+            <select>
+              <option>Gold</option>
+              <option>Silver</option>
+            </select>
+            <div class="pro-07-quantity">
+              <button class="pro-07-decrease">-</button>
+              <input type="text" value="1">
+              <button class="pro-07-increase">+</button>
+            </div>
+          </div>
+          <a href="#" class="pro-07-add-cart">ADD TO CART</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="pro-07-product">
+      <div class="pro-07-discount">45%</div>
+      <div class="pro-07-product-img">
+        <img src="image/rings/ring1.webp" alt="Diamond Ring" class="pro-07-main-img">
+        <img src="image/rings/ring1-1.webp" alt="Diamond Ring Back" class="pro-07-hover-img">
+        <div class="pro-07-overlay">
+          <i class="fas fa-heart"></i>
+          <i class="fas fa-eye"></i>
+        </div>
+      </div>
+      <div class="pro-07-divider"></div>
+      
+      <div class="pro-07-info">
+        <p class="pro-07-category">JEWELRY</p>
+        <h3>Chic Diamond Ring</h3>
+        <p class="pro-07-price">From Rs. 22.00 <s>Rs. 40.00</s></p>
+        <div class="pro-07-hover-actions">
+          <div class="pro-07-action-row">
+            <select>
+              <option>Gold</option>
+              <option>Silver</option>
+            </select>
+            <div class="pro-07-quantity">
+              <button class="pro-07-decrease">-</button>
+              <input type="text" value="1">
+              <button class="pro-07-increase">+</button>
+            </div>
+          </div>
+          <a href="#" class="pro-07-add-cart">ADD TO CART</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="pro-07-product">
+      <div class="pro-07-discount">64%</div>
+      <div class="pro-07-product-img">
+        <img src="image/earrings/earring2.webp" alt="Gemstone Jhumkas" class="pro-07-main-img">
+        <img src="image/earrings/earring2-1.webp" alt="Gemstone Jhumkas Back" class="pro-07-hover-img">
+        <div class="pro-07-overlay">
+          <i class="fas fa-heart"></i>
+          <i class="fas fa-eye"></i>
+                  </div>
+      </div>
+      <div class="pro-07-divider"></div>
+      
+      <div class="pro-07-info">
+        <p class="pro-07-category">JEWELRY</p>
+        <h3>Gemstone Jhumkas</h3>
+        <p class="pro-07-price">Rs. 18.00 <s>Rs. 50.00</s></p>
+        <div class="pro-07-hover-actions">
+          <div class="pro-07-action-row">
+            <select>
+              <option>Gold</option>
+              <option>Silver</option>
+            </select>
+            <div class="pro-07-quantity">
+              <button class="pro-07-decrease">-</button>
+              <input type="text" value="1">
+              <button class="pro-07-increase">+</button>
+            </div>
+          </div>
+          <a href="#" class="pro-07-add-cart">ADD TO CART</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="pro-07-product">
+      <div class="pro-07-discount">68%</div>
+      <div class="pro-07-product-img">
+        <img src="image/earrings/earring3.webp" alt="Gold Earrings" class="pro-07-main-img">
+        <img src="image/earrings/earring3-1.webp" alt="Gold Earrings Back" class="pro-07-hover-img">
+        <div class="pro-07-overlay">
+          <i class="fas fa-heart"></i>
+          <i class="fas fa-eye"></i>
+        </div>
+      </div>
+      <div class="pro-07-divider"></div>
+      <div class="pro-07-info">
+        <p class="pro-07-category">JEWELRY</p>
+        <h3>Drop Gold Earrings</h3>
+        <p class="pro-07-price">From Rs. 14.00 <s>Rs. 44.00</s></p>
+        <div class="pro-07-hover-actions">
+          <div class="pro-07-action-row">
+            <select>
+              <option>Gold</option>
+              <option>Silver</option>
+            </select>
+            <div class="pro-07-quantity">
+              <button class="pro-07-decrease">-</button>
+              <input type="text" value="1">
+              <button class="pro-07-increase">+</button>
+            </div>
+          </div>
+          <a href="#" class="pro-07-add-cart">ADD TO CART</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+ 
+</section>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    
+    
+    <div class="footer-col">
+     <img src="image/logo.webp" alt="Logo" class="footer-logo">
+
+      <p><i class="fa-solid fa-location-dot"></i> <a href="https://www.google.com/maps/place/55+East+10th+street,+new+york" target="_blank">55 East 10th street, new york, ny 10003, united states</a></p>
+<p><i class="fa-solid fa-phone"></i><a href="tel:+2201234567890">+ (220) 123 456 7890</p>
+<p><i class="fa-regular fa-envelope"></i> <a href="mailto:demo123546@gmail.com">demo123546@gmail.com</a></p>
+
+
+     
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="aboutus.html">About us</a></li>
+        <li><a href="#">Contact us</a></li>
+        <li><a href="#">Faq’s</a></li>
+        <li><a href="#">News</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>Privacy & terms</h4>
+      <ul>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Refund policy</a></li>
+        <li><a href="#">Shipping & return</a></li>
+        <li><a href="#">Terms & condition</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-col">
+      <h4>Category</h4>
+      <ul>
+        <li><a href="#">Rings</a></li>
+        <li><a href="#">Earring</a></li>
+        <li><a href="#">Pendant</a></li>
+        <li><a href="#">Necklaces</a></li>
+        <li><a href="#">Bracelets</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-col">
+      <h4>Visit store</h4>
+      <p>Mon - Sat : 10am - 11pm</p>
+      <p>Sun : 10am - 4pm</p>
+      <p>7 Days a week</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+  <div class="footer-flex">
+    
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+      <span class="newsletter-text">Subscribe and get 15% discount.</span>
+      <form>
+        <span><input type="email" placeholder="Enter your email" required></span>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js" defer></script>
+  <script src="script2.js" defer></script>
+  <script src="script3.js" defer></script>
+</body>
+</html>

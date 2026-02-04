@@ -1,0 +1,58 @@
+<section class="news-section">
+  <h2>Jewelry News</h2>
+  <div class="news-slider">
+    <div class="news-track" id="newsTrack">
+
+      <div class="news-card"><img src="image/news/n1.webp"><p>News 1</p></div>
+      <div class="news-card"><img src="image/news/n2.webp"><p>News 2</p></div>
+      <div class="news-card"><img src="image/news/n3.webp"><p>News 3</p></div>
+      <div class="news-card"><img src="image/news/n4.webp"><p>News 4</p></div>
+      <div class="news-card"><img src="image/news/n5.webp"><p>News 5</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.news-slider {
+  overflow: hidden;
+  width: 100%;
+}
+.news-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+.news-card {
+  flex: 0 0 calc(100% / 3);
+  text-align: center;
+  padding: 10px;
+}
+.news-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const newsTrack = document.getElementById("newsTrack");
+  const newsCards = document.querySelectorAll("#newsTrack .news-card");
+  let newsIndex = 0;
+  const visibleNewsCards = 3;
+  const totalNewsCards = newsCards.length;
+
+  function autoNewsSlide() {
+    newsIndex++;
+    newsTrack.style.transition = "transform 0.6s ease";
+    newsTrack.style.transform = `translateX(-${newsIndex * (100 / visibleNewsCards)}%)`;
+
+    if (newsIndex > totalNewsCards - visibleNewsCards) {
+      setTimeout(() => {
+        newsTrack.style.transition = "none";
+        newsTrack.style.transform = "translateX(0)";
+        newsIndex = 0;
+      }, 600);
+    }
+  }
+  setInterval(autoNewsSlide, 4000);
+});
+</script>

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JELWO Jewelry</title>
+  <link rel="stylesheet" href="style.css">
+  
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="top-bar">
+ 
+  <div class="logo-announcement">
+    <div class="header__logo">
+      <a href="index.html"><img src="image/logo.webp" alt="Logo"></a>
+    </div>
+    <div class="header__divider"></div>
+    <div class="announcement">Free UK standard delivery on all orders.</div>
+  </div>
+
+  
+  
+<div class="search-login-icons">
+  <!-- Search -->
+  <div class="search-container">
+    <input type="text" placeholder="Search product..." class="search-box">
+    <i class="fas fa-search search-icon"></i>
+  </div>
+
+  <!-- User -->
+  <a href="sign-in.html">
+    <i class="fa-solid fa-user"></i>
+  </a>
+
+  <!-- Wishlist -->
+  <a href="wishlist.html">
+    <i class="fa-solid fa-heart"></i><span>(0)</span>
+  </a>
+
+  <!-- Cart -->
+   <input type="checkbox" id="cart-toggle">
+
+  <!-- Cart Icon -->
+  <label for="cart-toggle" class="cart-btn">
+    <i class="fa-solid fa-bag-shopping"></i><span>(0)</span>
+  </label>
+
+  <!-- Overlay -->
+  <label for="cart-toggle" class="cart-overlay"></label>
+
+  <!-- Sidebar Cart -->
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <span>My shopping cart</span>
+      <label for="cart-toggle" class="close-btn">✖</label>
+    </div>
+
+    <div class="cart-empty">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <p>Your cart is empty</p>
+      <button class="continue-btn">CONTINUE SHOPPING</button>
+    </div>
+
+    <div class="suggestions">
+      <h3>You might also like</h3>
+      <div class="suggestion-item">
+        <img src="https://via.placeholder.com/70" alt="Pendant">
+        <div>
+          <p>Framed gold pendant</p>
+          <p>Rs. 22.00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+<nav class="nav-bar">
+  <div class="contact">
+    <i class="fas fa-headset"></i> <span>(220) 123 456 7890</span>
+  </div>
+
+  <ul class="nav-menu">
+ 
+  <!-- HOME -->
+<li class="dropdown-parent">
+  <a href="index.html">HOME</a> <i class="fas fa-chevron-down"></i>
+  <div class="mega-menu home-menu">
+    <div class="home-item">
+      <img src="image/home/home1.webp" alt="Unique Jewelry">
+      <span>01 Unique Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home2.webp" alt="Modern Jewelry">
+      <span>02 Modern Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home3.webp" alt="Traditional Jewelry">
+      <span>03 Traditional Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home4.webp" alt="Luxury Jewelry">
+      <span>04 Luxury Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home5.webp" alt="Elegant Jewelry">
+      <span>05 Elegant Jewelry</span>
+    </div>
+    <div class="home-item">
+      <img src="image/home/home6.webp" alt="Classic Jewelry">
+      <span>06 Classic Jewelry</span>
+    </div>
+  </div>
+</li>
+
+
+  <!-- SHOP -->
+<li class="dropdown-parent">
+  <a href="collection.html">SHOP</a> <i class="fas fa-chevron-down"></i>
+  <div class="mega-menu-shop">
+    
+    <div class="menu-column1">
+     <h4><a href="earrings.html">Earrings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="gold-earrings.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Bucket shoes</a>
+      <a href="rashmi-ring.html">Diamond rashmi ring</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="diamond-ring.html">Glitter diamond ring</a>
+    </div>
+
+    <div class="menu-column1">
+      <h4><a href="necklace.html"> Necklace</a></h4>
+      <a href="gold-earrings.html">Rose gold rings</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="rashmi-ring.html">Bucket shoes</a>
+      <a href="flowerjumka.html">Color print sandal</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="pearl-earrings.html">Simple Pearl earrings</a>
+    </div>
+
+    <div class="menu-column1">
+      <h4><a href="rings.html">Rings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Dark sunglasses</a>
+      <a href="diamond-ring.html">Half sleeve tshirt</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="nosepin.html">Gold nose pin</a>
+    </div>
+
+    <div class="menu-column1">
+      <h4><a href="bracelets.html">Bracelets</a></h4>
+      <a href="diamond-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Formal shoes</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="rashmi-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+    </div>
+
+    <!-- Banner Image -->
+    <div class="menu-banner1">
+      <a href="shop-banner.html">
+        <img src="image/home/shop-banner.webp" alt="Shop Banner">
+      </a>
+    </div>
+
+  </div>
+</li>
+
+<!-- PRODUCTS -->
+
+<!-- PRODUCTS -->
+<li class="dropdown-parent">
+  <a href="gold-earrings.html">PRODUCTS</a> <i class="fas fa-chevron-down"></i>
+  <div class="mega-menu-products7">
+    
+    <!-- Column 1 -->
+    <div class="menu-column7">
+      <h4><a href="earrings.html">Earrings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="gold-earrings.html">Brown sunglasses</a>
+      <a href="flowerjumka.htmls">Bucket shoes</a>
+      <a href="rashmi-ring.html">Diamond rashmi ring</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="diamond-ring.html">Glitter diamond ring</a>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="menu-column7">
+      <h4><a href="bracelets.html">Bracelets</a></h4>
+      <a href="diamond-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Formal shoes</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="rashmi-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="menu-column7">
+      <h4><a href="necklace.html">Necklace</a></h4>
+      <a href="gold-earrings.html">Rose gold rings</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="rashmi-ring.html">Bucket shoes</a>
+      <a href="flowerjumka.html">Color print sandal</a>
+      <a href="bangle.html">Floral gold bangle</a>
+      <a href="pearl-earrings.html">Simple Pearl earrings</a>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="menu-column7">
+      <h4><a href="rings.html"> Rings</a></h4>
+      <a href="rosegold-ring.html">Blue heavy t-shirt</a>
+      <a href="nosepin.html">Brown sunglasses</a>
+      <a href="flowerjumka.html">Dark sunglasses</a>
+      <a href="diamond-ring.html">Half sleeve tshirt</a>
+      <a href="pearl-earrings.html">Formal shirt</a>
+      <a href="nosepin.html">Gold nose pin</a>
+    </div>
+
+   <div class="menu-banner1">
+      <a href="shop-banner.html">
+        <img src="image/home/shop-banner.webp" alt="Shop Banner">
+      </a>
+    </div>
+   
+
+  </div>
+</li>
+
+
+  <!-- BLOG -->
+  <li><a href="blog.html">BLOG</a></li>
+
+  <!-- PAGES -->
+  <li class="dropdown-parent">
+  <a href="aboutus.html">PAGES</a> <i class="fas fa-chevron-down"></i>
+  <ul class="dropdown pages-dropdown">
+    
+    <!-- About Us with Submenu -->
+    <li class="has-submenu">
+      <a href="aboutus.html">About us <i class="fas fa-chevron-right"></i></a>
+      <ul class="sub-dropdown">
+        <li><a href="aboutus.html">About us 1</a></li>
+        <li><a href="about-us2.html">About us 2</a></li>
+      </ul>
+    </li>
+
+    <!-- Contact with Submenu -->
+    <li class="has-submenu">
+      <a href="contact1.html">Contact <i class="fas fa-chevron-right"></i></a>
+      <ul class="sub-dropdown">
+        <li><a href="contact1.html">Contact 1</a></li>
+        <li><a href="contact2.html">Contact 2</a></li>
+      </ul>
+    </li>
+
+    <li><a href="Faq's.html">FAQ's</a></li>
+    <li><a href="privacy-policy.html">Privacy policy</a></li>
+    <li><a href="refund-policy.html">Refund policy</a></li>
+    <li><a href="store-location.html">Store location</a></li>
+    <li><a href="shippinh&return.html">Shipping & return</a></li>
+    <li><a href="terms&condition.html">Terms & condition</a></li>
+  </ul>
+</li>
+
+</ul>
+
+  <div class="try-home"> 
+    <i class="fas fa-home"></i> <span>FREE TRY AT HOME</span>
+  </div>
+</nav>
+
+
+
+<div class="news-banner">
+  <img src="image/home/collection.webp" alt="News Banner" class="banner-img">
+  
+  <div class="banner-content">
+    <p>HOME -NEWS </p>
+    <h1>News</h1>
+  </div>
+</div>
+</div>
+
+  <div class="blog-12-section-container">
+    <!-- LEFT PART -->
+    <div class="blog-12-left-part">
+      <div class="blog-12-search-box">
+        <input type="text" placeholder="Search">
+        <i class="fa fa-search"></i>
+      </div>
+  <!-- Recent Posts -->
+      <div class="blog-12-recent-posts">
+        <h3>Recent posts</h3>
+
+        <div class="blog-12-post-item">
+          <a href="https://example.com" class="blog-12-post-thumb">
+            <img src="image/news/n2.webp" alt="Post 1">
+          </a>
+          <div class="blog-12-post-info">
+            <div class="blog-12-post-date">MAR 10, 2025</div>
+            <div class="blog-12-post-title">
+              <a href="https://example.com">Jewels as unique as your journey.</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-12-post-item">
+          <a href="https://example.com" class="blog-12-post-thumb">
+            <img src="image/news/n3.webp" alt="Post 2">
+          </a>
+          <div class="blog-12-post-info">
+            <div class="blog-12-post-date">MAR 02, 2025</div>
+            <div class="blog-12-post-title">
+              <a href="https://example.com">Crafted for the moments that matter.</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-12-post-item">
+          <a href="https://example.com" class="blog-12-post-thumb">
+            <img src="image/news/n4.webp" alt="Post 3">
+          </a>
+          <div class="blog-12-post-info">
+            <div class="blog-12-post-date">MAR 02, 2025</div>
+            <div class="blog-12-post-title">
+              <a href="https://example.com">Timeless treasures moments.</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Tags -->
+      <div class="blog-12-tags">
+        <h3>Tags</h3>
+        <div class="blog-12-tag-list">
+          <a href="#">ACCESSORIES</a>
+          <a href="#">BLOG</a>
+          <a href="#">CLOTHING</a>
+          <a href="#">FASHION</a>
+          <a href="#">HANDMADE</a>
+        </div>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="blog-12-newsletter">
+        <h3>Newsletter</h3>
+        <form class="blog-12-newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit"><i class="fa-regular fa-envelope"></i></button>
+        </form>
+      </div>
+      
+  <div class="insta-1-section">
+    <h2>Instagram</h2>
+    <div class="insta-1-gallery">
+      <a href="https://instagram.com" target="_blank" class="insta-1-item">
+        <img src="image/news/insta-1.avif" alt="image1">
+        <div class="insta-1-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" class="insta-1-item">
+        <img src="image/news/insta-2.avif" alt="image2">
+        <div class="insta-1-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" class="insta-1-item">
+        <img src="image/news/insta-3.avif" alt="image3">
+        <div class="insta-1-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" class="insta-1-item">
+        <img src="image/news/insta-4.avif" alt="image4">
+        <div class="insta-1-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" class="insta-1-item">
+        <img src="image/news/insta-5.avif" alt="image5">
+        <div class="insta-1-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </a>
+
+      <a href="https://instagram.com" target="_blank" class="insta-1-item">
+        <img src="image/news/insta-6.avif" alt="image6">
+        <div class="insta-1-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </a>
+    </div>
+  </div>
+    </div>
+    
+
+    
+  <!-- RIGHT PART -->
+<div class="blog-12-right-part">
+
+  <!-- ✅ TOP IMAGE wrapper -->
+  <div class="right-1-top-img">
+    <a href="news5.html">
+      <img src="image/news/n1-1.webp" alt="Top Image">
+    </a>
+  </div>
+
+  <div class="right-1-post">
+    <div class="right-1-meta">
+      Mar 10, 2025 / By Andrew johns / 2 comments
+    </div>
+    <h1 class="right-1-title">Jewels as unique as your journey.</h1>
+    <div class="right-1-content">
+      <p>As part of our mission create space for women to express their sensuality without shame fear or the patriarchal gaze we’re asking women to invite us into their most intimate space. Fashion you can buy, but style you possess. The key to style is learning who you are, which takes years. There’s no how-to road map to style.</p>
+      <p>Style is the only thing you can’t buy. It’s not in a shopping bag, a label, or a price tag. It’s something reflected from our soul to the outside world - an emotion. I thank you for the recognition of the brilliance.</p>
+    </div>
+    <div class="right-1-images">
+      <div><img src="image/news/news-1-bg1.webp" alt="image 1"></div>
+      <div><img src="image/news/news-1-bg2.webp" alt="image 2"></div>
+    </div>
+  </div>
+  <!-- QUOTE -->
+  <div class="right-2-quote-box">
+    <strong>I thank you for the recognition of the brilliance. It’s something reflecte from our soul to the outside world - an emotion.</strong>
+  </div>
+
+  <!-- PARAGRAPH -->
+  <div class="right-2-desc">
+    Fashion is what you’re offered four times a year by designers. And style is what you choose. 
+    I think there is beauty in everything. What ‘normal’ people would perceive as ugly, 
+    I can usually see something of beauty in it. Shoes transform your body language and attitude. 
+    They lift you physically and emotionally.
+  </div>
+
+  <!-- TAGS -->
+  <div class="right-2-tags">
+    <a href="#">ACCESSORIES</a>
+    <a href="#">BLOG</a>
+    <a href="#">CLOTHING</a>
+    <a href="#">FASHION</a>
+    <a href="#">HANDMAD</a>
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="right-2-social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+  </div>
+
+    <!-- Prev / Next -->
+  <div class="right-3-nav">
+    <a href="prev-post.html"><span>&larr;</span> PREV POST</a>
+    <a href="next-post.html">NEXT POST <span>&rarr;</span></a>
+  </div>
+
+  <!-- Comments -->
+  <div class="right-3-comments">
+    <h3>Comment (2)</h3>
+
+    <!-- Comment 1 -->
+    <div class="right-3-comment">
+      <div class="right-3-avatar">SD</div>
+      <div class="right-3-comment-content">
+        <h4>sdfj</h4>
+        <div class="right-3-date">Aug 28, 2025</div>
+        <div class="right-3-text">test comment</div>
+      </div>
+    </div>
+
+    <!-- Comment 2 -->
+    <div class="right-3-comment">
+      <div class="right-3-avatar">CJ</div>
+      <div class="right-3-comment-content">
+        <h4>Cjj kvkvkv</h4>
+        <div class="right-3-date">Jun 28, 2025</div>
+        <div class="right-3-text">Jcjvvjvjvhcccj</div>
+      </div>
+    </div>
+
+  </div>
+   <div class="right-4-comment-box">
+    <h3>Leave a comment</h3>
+    
+    <form>
+      <label for="name">Name*</label>
+      <input type="text" id="name" placeholder="Name" required>
+
+      <label for="email">Email address*</label>
+      <input type="email" id="email" placeholder="Email address" required>
+
+      <label for="message">Message*</label>
+      <textarea id="message" placeholder="Message" required></textarea>
+
+      <button type="submit">POST COMMENT</button>
+    </form>
+  </div>
+</div>
+
+  </div>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    
+    
+    <div class="footer-col">
+     <img src="image/logo.webp" alt="Logo" class="footer-logo">
+
+      <p><i class="fa-solid fa-location-dot"></i> <a href="https://www.google.com/maps/place/55+East+10th+street,+new+york" target="_blank">55 East 10th street, new york, ny 10003, united states</a></p>
+<p><i class="fa-solid fa-phone"></i><a href="tel:+2201234567890">+ (220) 123 456 7890</p>
+<p><i class="fa-regular fa-envelope"></i> <a href="mailto:demo123546@gmail.com">demo123546@gmail.com</a></p>
+
+
+     
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="aboutus.html">About us</a></li>
+        <li><a href="#">Contact us</a></li>
+        <li><a href="#">Faq’s</a></li>
+        <li><a href="#">News</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>Privacy & terms</h4>
+      <ul>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Refund policy</a></li>
+        <li><a href="#">Shipping & return</a></li>
+        <li><a href="#">Terms & condition</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-col">
+      <h4>Category</h4>
+      <ul>
+        <li><a href="#">Rings</a></li>
+        <li><a href="#">Earring</a></li>
+        <li><a href="#">Pendant</a></li>
+        <li><a href="#">Necklaces</a></li>
+        <li><a href="#">Bracelets</a></li>
+      </ul>
+    </div>
+
+   
+    <div class="footer-col">
+      <h4>Visit store</h4>
+      <p>Mon - Sat : 10am - 11pm</p>
+      <p>Sun : 10am - 4pm</p>
+      <p>7 Days a week</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+  <div class="footer-flex">
+    
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+      <span class="newsletter-text">Subscribe and get 15% discount.</span>
+      <form>
+        <span><input type="email" placeholder="Enter your email" required></span>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
